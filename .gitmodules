@@ -1,0 +1,6 @@
+[submodule "front"]
+	path = front
+	url = https://github.com/alexis3102/front-finanzas.git
+[submodule "back"]
+	path = back
+	url = https://github.com/alexis3102/FINANZAS_PROYECT.git
